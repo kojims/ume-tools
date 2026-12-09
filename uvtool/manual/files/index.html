@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保存・入出力・Blender | UVTool iPad 操作ガイド</title><meta name="description" content="UVTool iPad 1.0（3）公式マニュアル。保存・入出力・Blender。Apple PencilでのUV編集、UV展開、OBJ・GLBとBlenderの操作ガイド。">
+<link rel="canonical" href="https://kojims.github.io/ume-tools/uvtool/manual/files/"><link rel="alternate" hreflang="ja" href="https://kojims.github.io/ume-tools/uvtool/manual/files/"><link rel="alternate" hreflang="en" href="https://kojims.github.io/ume-tools/uvtool/manual/en/files/"><link rel="alternate" hreflang="x-default" href="https://kojims.github.io/ume-tools/uvtool/manual/files/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="UME TOOLS"><meta property="og:title" content="保存・入出力・Blender | UVTool iPad 操作ガイド"><meta property="og:description" content="UVTool iPad 1.0（3）公式マニュアル。保存・入出力・Blender。Apple PencilでのUV編集、UV展開、OBJ・GLBとBlenderの操作ガイド。"><meta property="og:url" content="https://kojims.github.io/ume-tools/uvtool/manual/files/"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://kojims.github.io/ume-tools/uvtool/manual/assets/workspace-ja.png"><meta property="og:image:alt" content="UVTool iPad">
+<link rel="stylesheet" href="../../../style.css"><link rel="stylesheet" href="../../../uvtool/manual/assets/guide.css">
+<script src="../assets/guide.js" defer></script></head>
+<body class="guide" data-search-index="../assets/search-ja.json">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="sitehead"><a href="../../../"><strong>UME TOOLS</strong></a><div class="languages"><a hreflang="ja" lang="ja" href="./" aria-current="true">日本語</a><a hreflang="en" lang="en" href="../en/files/" >English</a></div></header>
+<div class="guidebar"><nav aria-label="サイト"><a href="../../">UVTool</a><a href="../">操作ガイド</a><a href="../../support/">サポート</a><a href="https://apps.apple.com/jp/app/id6841410145">App Store</a></nav></div>
+<div class="layout"><aside><details class="chapter-menu"><summary>ガイドの目次</summary>
+<form role="search" class="search" hidden><label for="query">ガイド内検索</label><input id="query" type="search" placeholder="シーム、書き出し…" maxlength="90" autocomplete="off"><button>検索</button></form>
+<div class="search-results" hidden><p class="search-status" role="status"></p><ul></ul></div>
+<nav aria-label="ガイドの目次"><ul><li><a href="../">クイックスタート</a></li><li><a href="../interface/">画面と基本操作</a></li><li><a href="../unwrap/">シームとUV展開</a></li><li><a href="../edit/">選択とUV編集</a></li><li><a aria-current=page href="./">保存・入出力・Blender</a></li><li><a href="../help/">設定・FAQ・更新履歴</a></li></ul></nav></details></aside>
+<main id="main"><div class="guide-label">UVTool iPad · 1.0</div><h1>保存・入出力・Blender</h1>
+<nav class="toc" aria-label="ページ内目次"><strong>このページの内容</strong><ul><li><a href="#topic-1">ファイルを開く</a></li><li><a href="#topic-2">OBJ・GLB・Seamサイドカー</a></li><li><a href="#topic-3">Autosaveと復元</a></li><li><a href="#topic-4">Blenderとの連携</a></li></ul></nav>
+<article><h2 id="topic-1">ファイルを開く</h2><p><strong>ファイルを開く</strong>をタップし、iPadのファイルピッカーでOBJまたはGLBを選びます。元モデルにUVがあればUVビューを確認します。未展開の場合は、切れ目を設定して展開してください。元ファイルの再読み込みとAutosaveの復元は別の操作なので、編集済みデータを再開するときは復元を選びます。</p><h2 id="topic-2">OBJ・GLB・Seamサイドカー</h2><p><strong>書き出し</strong>からOBJを書き出せます。GLBを開いた作業ではGLBの書き出しも選択でき、GLBからOBJへの変換時は確認が表示されます。未展開状態ではモデル書き出しが無効になる場合があります。例として、除外面がないことを確認し、編集結果を元モデルと別名で保存します。</p><p>同メニューに<strong>Seamサイドカーを書き出す／読み込む</strong>があります。シームを再利用するときは対応するモデルとサイドカーを組にして保管します。OBJやGLBを別アプリで扱う際、UV境界とそのアプリのシームフラグは個別に確認してください。</p><h2 id="topic-3">Autosaveと復元</h2><p>編集中の作業はAutosaveの対象です。再起動時に「前回の作業を復元しますか？」が表示されたら復元を選び、作業モデル・UV・シームを確認します。重要な節目では共有や保管に使える別ファイルも書き出してください。</p><h2 id="topic-4">Blenderとの連携</h2><ol><li>BlenderからOBJまたはバイナリglTF（.glb）を出力し、iPadの「ファイル」で開ける場所へ置きます。</li><li>UVToolで編集し、元ファイルを残して別名で書き出します。GLBで作業を始めた場合はGLBでの戻しも選べます。</li><li>Blenderで編集結果を読み込み、UV EditingでUVを表示します。チェック柄の画像を使って歪みを確認し、マテリアル、向き、除外した部品も確認します。</li></ol></article>
+<nav class="pager" aria-label="前後ページ"><a rel="prev" href="../edit/"><small>前のページ</small>選択とUV編集</a><a rel="next" href="../help/"><small>次のページ</small>設定・FAQ・更新履歴</a></nav>
+</main></div><footer>© 2026 UME TOOLS · <a href="../../support/">サポート</a> · <a href="../../privacy/">プライバシー</a></footer></body></html>
